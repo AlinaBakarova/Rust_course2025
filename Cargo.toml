@@ -1,0 +1,12 @@
+[workspace]
+resolver = "2"
+members = [
+
+    "elective/hw0/add", 
+    "elective/hw1/add" 
+    "elective/hw0/add",
+    "elective/hw5/prefix",
+    "elective/hw6/mpsc",
+    "elective/hw6/crawler"
+]
+
