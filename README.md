@@ -2,7 +2,7 @@
 
 This repository contains assignments from the Rust programming course at MIPT (Moscow Institute of Physics and Technology).
 
-## Projects
+## Projects (hw6)
 
 ### Web Crawler
 Async web crawler implementing URL queue processing with duplicate detection using Tokio and reqwest.
